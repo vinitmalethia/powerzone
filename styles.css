@@ -37,3 +37,200 @@
 +@media(max-width:360px){.anatomy-stage{height:420px}.anatomy-orbit{height:385px;min-height:370px}.anatomy-controls{gap:4px}.view-toggle{padding:0 6px}.view-toggle span{font-size:6px}.model-zoom{gap:3px}.model-zoom button{width:32px}.model-reset{padding:0 6px;font-size:5px}.exercise-detail-stats{gap:9px;padding:11px}.exercise-instructions{grid-template-columns:1fr}}
 +@media(prefers-reduced-motion:reduce){.anatomy-stage:before,.anatomy-orbit,.muscle-group.selected,.demo-pose{animation:none!important}.exercise-card,.muscle-group,.exercise-art,.anatomy-orbit{transition:none!important}}
 @media(min-width:701px){.facility-card:nth-child(4),.facility-card:nth-child(5){grid-column:span 6}}
+
+/* Mobile-first readability and touch refinements */
+@media(max-width:950px){
+  .body-copy,.section-intro,.facility-info p,.plan-detail,.plan-benefits,.membership-note{font-size:13px;line-height:1.7}
+  .desktop-nav a{font-size:10px}
+  .contact-row{font-size:12px}
+  .contact-row dt{font-size:9px}
+}
+@media(max-width:700px){
+  html{scroll-padding-top:72px;overflow-x:clip}
+  body{font-size:16px;overflow-x:clip}
+  .site-header,.site-header.scrolled{height:68px;padding:0 16px}
+  .brand-logo{width:40px;height:40px;flex-basis:40px}
+  .wordmark{font-size:12px;letter-spacing:.09em;gap:7px}
+  .menu-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+  .mobile-menu{padding:86px 22px 20px;overscroll-behavior:contain}
+  .mobile-menu nav>a:not(.button){font-size:clamp(31px,8vw,38px);padding:6px 0;min-height:47px}
+  .mobile-menu nav>a span{font-size:10px}
+  .mobile-menu nav .button{min-height:48px;font-size:10px}
+  .mobile-menu>p{font-size:13px}
+  .hero{height:100svh;min-height:min(620px,100svh);padding:90px 20px 68px}
+  .hero-content{margin-top:2vh;max-width:100%}
+  .hero h1{font-size:clamp(56px,17vw,84px);line-height:.84;letter-spacing:-.035em}
+  .hero-eyebrow,.eyebrow{font-size:10px;letter-spacing:.13em;gap:9px}
+  .hero-copy{font-size:15px;line-height:1.6;margin:20px 0 23px;max-width:320px}
+  .hero-actions{gap:9px;flex-wrap:wrap}
+  .button{min-height:48px;padding:0 14px;gap:10px;font-size:10px;letter-spacing:.09em}
+  .button-small{min-height:44px}
+  .hero-bottom{left:20px;right:20px;bottom:18px;font-size:9px;letter-spacing:.11em}
+  .hero-index{font-size:16px;right:17px;bottom:83px}
+  .ticker{height:48px}
+  .ticker-track{font-size:19px}
+  .section{padding:66px 20px}
+  .section-kicker{font-size:9px;letter-spacing:.1em;padding-top:11px;gap:10px}
+  .section-kicker span:last-child{max-width:52%}
+  .about-section{padding-top:76px;padding-bottom:68px}
+  .about-grid{gap:27px;margin-top:33px}
+  .about-image-wrap{height:clamp(245px,70vw,360px);margin-right:10px}
+  .image-stamp{font-size:17px;bottom:16px;left:15px;padding:10px 12px}
+  .about-copy h2,.section-heading-row h2,.experience-heading h2{font-size:clamp(49px,14vw,76px);line-height:.87}
+  .about-copy .eyebrow,.section-heading-row .eyebrow,.experience-heading .eyebrow{font-size:10px;margin-bottom:15px}
+  .body-large{font-size:17px;line-height:1.5;margin:18px 0 9px}
+  .body-copy,.section-intro{font-size:14px;line-height:1.7;max-width:100%}
+  .text-link{font-size:10px;min-height:44px;align-items:center;gap:14px}
+  .about-caption{margin-top:31px;font-size:8px;letter-spacing:.09em;gap:12px}
+  .section-heading-row{margin:39px 0 28px}
+  .section-heading-row .section-intro,.experience-heading .section-intro{font-size:14px;margin-top:15px}
+  .facility-grid{gap:12px}
+  .facility-card,.facility-card:nth-child(n){height:clamp(270px,78vw,330px);min-height:270px}
+  .facility-card:nth-child(2),.facility-card:nth-child(5){height:clamp(270px,78vw,330px)}
+  .facility-number{font-size:10px;top:15px;left:15px}
+  .facility-info{left:16px;right:16px;bottom:17px}
+  .facility-info h3{font-size:28px;line-height:1;margin-bottom:7px;padding-right:38px}
+  .facility-info p{font-size:13px;line-height:1.55;max-width:calc(100% - 32px)}
+  .facility-arrow{width:36px;height:36px;right:14px;bottom:18px}
+  .experience-section .section,.anatomy-section .section,.tour-section .section{padding:68px 20px}
+  .experience-heading{margin:37px 0 27px;display:block}
+  .experience-heading h2{font-size:clamp(48px,14vw,76px)}
+  .goal-tab{font-size:18px;min-height:64px;padding:11px 12px}
+  .goal-tab span,.result-index,.result-label{font-size:9px;letter-spacing:.11em}
+  .goal-result{padding:20px 15px;gap:18px}
+  .goal-copy h3{font-size:28px}
+  .goal-copy p,.goal-examples p{font-size:13px;line-height:1.65}
+  .goal-categories li{font-size:13px;padding:9px 0}
+  .goal-cta{margin-top:18px}
+  .anatomy-layout{margin-inline:0}
+  .anatomy-viewer{padding:13px 10px}
+  .anatomy-stage{height:clamp(390px,112vw,470px);min-height:390px}
+  .anatomy-topline{font-size:9px;gap:8px}
+  .drag-hint{font-size:8px}
+  .anatomy-hover-label{font-size:9px;bottom:13px;padding:9px 10px}
+  .anatomy-controls{gap:6px;flex-wrap:wrap}
+  .view-toggle,.model-reset,.model-zoom button{min-height:46px}
+  .view-toggle{padding:0 10px}
+  .view-toggle span{font-size:9px}
+  .model-zoom{font-size:10px;gap:5px}
+  .model-zoom button{width:44px}
+  .model-reset{padding:0 9px;font-size:8px}
+  .model-footnote{font-size:7px;letter-spacing:.06em;gap:10px}
+  .anatomy-sidebar{padding:19px 13px}
+  .anatomy-sidebar-top h3{font-size:36px}
+  .muscle-index{font-size:11px}
+  .anatomy-sidebar .muscle-option{font-size:18px;min-height:52px;padding:8px 10px}
+  .anatomy-sidebar .muscle-option span{font-size:9px}
+  .muscle-info{padding:14px 12px}
+  .muscle-description{font-size:13px;line-height:1.65}
+  .muscle-detail-grid>div>span{font-size:8px}
+  .muscle-detail-grid p{font-size:10px;line-height:1.5}
+  .muscle-detail-grid i{padding:5px 7px}
+  .exercise-section-head{margin-top:21px}
+  .exercise-section-head h4{font-size:25px}
+  .exercise-section-head>span{font-size:9px}
+  .exercise-grid{gap:11px}
+  .exercise-card{display:flex;flex-direction:column}
+  .exercise-preview{grid-template-columns:35% minmax(0,1fr);min-height:135px}
+  .exercise-art{height:135px;min-height:135px}
+  .exercise-number{top:8px;left:7px;font-size:8px;padding:5px}
+  .exercise-card-copy{padding:12px 10px 9px 12px;min-height:135px;justify-content:flex-start}
+  .exercise-card-copy>span:first-child{font-size:9px;line-height:1.35}
+  .exercise-card-copy strong{font-size:21px;line-height:1.03;margin:5px 0}
+  .exercise-meta{font-size:10px;line-height:1.4;overflow-wrap:anywhere}
+  .exercise-open-label{font-size:8px;margin-top:7px}
+  .exercise-add{position:static;width:100%;min-height:46px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:.11em;text-align:left}
+  .exercise-add b{font-size:14px}
+  .anatomy-sidebar .anatomy-note{font-size:10px;line-height:1.6;margin:14px 0}
+  .builder-open{min-height:50px;font-size:11px}
+  .gallery-grid{grid-template-rows:220px 150px 190px;gap:8px}
+  .gallery-item{min-height:140px}
+  .gallery-item span{font-size:9px;letter-spacing:.1em;left:10px;bottom:11px}
+  .tour-panorama{height:clamp(320px,95vw,410px)}
+  .tour-sample-badge,.tour-direction{font-size:8px;letter-spacing:.09em}
+  .tour-nav{height:44px;width:44px}
+  .tour-prev{left:9px}.tour-next{right:9px}
+  .tour-controls{left:11px;right:11px;bottom:10px;gap:9px}
+  .tour-controls>span{font-size:22px}
+  .tour-dots{gap:3px}
+  .tour-dots button{width:40px;height:40px;min-width:40px;min-height:40px;position:relative;background:transparent}
+  .tour-dots button:after{content:"";position:absolute;left:7px;right:7px;top:18px;height:4px;background:#ffffff60}
+  .tour-dots button.active:after{background:var(--lime)}
+  .tour-reset{min-height:44px;font-size:9px;padding:8px}
+  .training-band{height:390px}
+  .training-statement{font-size:clamp(55px,13vw,76px);line-height:.87}
+  .training-note{font-size:8px}
+  .trainer-photo:after{font-size:8px;letter-spacing:.1em}
+  .trainer-info h3{font-size:25px}
+  .trainer-info p{font-size:10px;line-height:1.5;letter-spacing:.08em}
+  .plans-grid{grid-template-columns:1fr;gap:11px}
+  .plan-card{min-height:0;padding:20px 18px}
+  .plan-duration{font-size:10px}
+  .plan-card h3{font-size:30px;margin:13px 0 4px}
+  .plan-detail{font-size:14px;min-height:0;margin-bottom:16px}
+  .plan-price{font-size:21px;padding-bottom:13px}
+  .plan-benefits{font-size:13px;line-height:1.65;margin:12px 0 16px}
+  .plan-card .button{min-height:46px;font-size:10px}
+  .membership-note{font-size:12px;line-height:1.6}
+  .contact-image{height:250px;min-height:250px}
+  .contact-image-tag{font-size:24px}
+  .contact-content{padding:28px 20px 35px}
+  .contact-content .section-kicker{margin-bottom:37px}
+  .contact-content h2{font-size:clamp(65px,17vw,88px)}
+  .contact-content .body-large{font-size:17px}
+  .contact-content .body-copy{font-size:14px}
+  .contact-details{margin:13px 0 18px}
+  .contact-row{grid-template-columns:86px minmax(0,1fr);gap:9px;padding:11px 0;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+  .contact-row dt{font-size:9px;letter-spacing:.08em}
+  .contact-row dd{line-height:1.55;overflow-wrap:anywhere}
+  .contact-row a{display:inline-block;min-height:24px}
+  .contact-main-cta{min-height:48px}
+  .contact-meta{margin-top:30px;padding-top:19px;font-size:8px;letter-spacing:.08em;gap:10px}
+  .site-footer{padding:39px 20px 16px}
+  .footer-main{gap:32px;padding-bottom:29px}
+  .footer-brand>p{font-size:35px;margin-top:24px}
+  .footer-links{gap:28px}
+  .footer-links>div{gap:11px;min-width:0}
+  .footer-label{font-size:9px}
+  .footer-links a,#footer-contact a,#footer-contact span{font-size:11px;line-height:1.45;overflow-wrap:anywhere}
+  .footer-bottom{font-size:8px;letter-spacing:.07em;gap:12px;line-height:1.5}
+  .floating-contact{right:12px;bottom:12px;min-height:46px;padding:7px 12px 7px 7px;font-size:9px;letter-spacing:.09em}
+  .floating-icon{width:32px;height:32px}
+  .lightbox-close{width:44px;height:44px;font-size:30px}
+  .exercise-dialog,.builder-dialog{max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}
+  .exercise-detail-copy{padding:25px 16px 18px}
+  .exercise-detail-copy h2{font-size:clamp(36px,10vw,44px)}
+  .exercise-detail-intro{font-size:13px;line-height:1.6}
+  .exercise-detail-stats span,.exercise-instructions h3{font-size:9px}
+  .exercise-detail-stats b{font-size:12px;line-height:1.45}
+  .exercise-instructions li{font-size:12px;line-height:1.55;margin-bottom:8px}
+  .detail-add{min-height:48px;font-size:10px}
+  .builder-head h2{font-size:38px}
+  .builder-head .eyebrow{font-size:9px}
+  .builder-exercise-top span{font-size:9px;line-height:1.5}
+  .builder-exercise-top h3{font-size:21px}
+  .builder-fields label{font-size:9px}
+  .builder-fields input{height:44px;font-size:14px}
+  .builder-fields button{min-height:44px;font-size:9px}
+  .builder-footer>span{font-size:9px}
+  .builder-footer>div{gap:7px}
+  .builder-footer .model-reset,.builder-footer .button{min-height:44px;font-size:8px}
+}
+@media(max-width:380px){
+  .hero{padding-left:17px;padding-right:17px}
+  .hero h1{font-size:clamp(53px,16.5vw,63px)}
+  .hero-actions{gap:7px}
+  .hero-actions .button{flex:1 1 auto;padding:0 9px;font-size:9px;gap:7px;letter-spacing:.06em}
+  .section{padding-left:17px;padding-right:17px}
+  .about-copy h2,.section-heading-row h2,.experience-heading h2{font-size:clamp(46px,13.5vw,56px)}
+  .anatomy-sidebar{padding:17px 11px}
+  .exercise-preview{grid-template-columns:33% minmax(0,1fr)}
+  .exercise-card-copy strong{font-size:19px}
+  .contact-row{grid-template-columns:75px minmax(0,1fr);font-size:12px}
+  .footer-links{gap:19px}
+  .builder-fields{gap:6px}
+  .builder-fields input{width:74px}
+  .builder-footer>div{gap:5px}
+}
+@media(prefers-reduced-motion:reduce){.mobile-menu,.button{transition:none!important}}
+.exercise-card{display:flex;flex-direction:column}.exercise-add{position:static;width:100%;min-height:46px;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;text-align:left;font-size:9px}.builder-exercise-top>button{width:44px;height:44px;display:grid;place-items:center}.tour-dots button{width:44px;height:44px;min-width:44px;min-height:44px}.tour-dots button:after{top:20px}
