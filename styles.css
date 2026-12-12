@@ -234,3 +234,25 @@
 }
 @media(prefers-reduced-motion:reduce){.mobile-menu,.button{transition:none!important}}
 .exercise-card{display:flex;flex-direction:column}.exercise-add{position:static;width:100%;min-height:46px;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;text-align:left;font-size:9px}.builder-exercise-top>button{width:44px;height:44px;display:grid;place-items:center}.tour-dots button{width:44px;height:44px;min-width:44px;min-height:44px}.tour-dots button:after{top:20px}
+
+/* Balanced mobile hero and floating actions */
+@media(max-width:700px){
+  .hero{height: min(820px, 100svh); min-height: min(650px, 100svh); padding: 104px 22px 74px; align-items:center}
+  .hero-content{width:100%; max-width:540px; margin:0 auto}
+  .hero h1{max-width:10ch; font-size:clamp(54px, 15.2vw, 78px); line-height:.88; letter-spacing:-.04em; text-wrap:balance}
+  .hero-copy{max-width:34ch; margin:21px 0 25px; font-size:16px; line-height:1.55}
+  .hero-actions{display:grid; grid-template-columns:1fr 1fr; gap:10px; width:100%}
+  .hero-actions .button{width:100%; min-width:0; min-height:54px; padding:0 10px; gap:7px; font-size:9px; letter-spacing:.07em; white-space:nowrap}
+  .hero-actions .button span{font-size:12px}
+  .hero-index,.hero-bottom{display:none}
+  .ticker{height:48px; transform:none;}
+  .ticker-track{font-size:18px; gap:25px}
+  .floating-contact{right:14px; bottom:calc(14px + env(safe-area-inset-bottom)); min-height:48px; width:48px; padding:6px; gap:0; justify-content:center; border-radius:50%; box-shadow:0 8px 28px #0008}
+  .floating-contact>span:last-child{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+  .floating-icon{width:36px; height:36px; font-size:18px}
+}
+@media(max-width:380px){
+  .hero{padding-left:18px;padding-right:18px}
+  .hero h1{font-size:clamp(52px,15vw,60px)}
+  .hero-actions{grid-template-columns:1fr;max-width:320px}
+}
