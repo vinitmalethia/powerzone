@@ -65,12 +65,11 @@ window.GYM_CONFIG = {
     ] }
   ],
   facilities: [
-    { title: 'Strength Training', description: 'Build a steady practice around the lifts that move you forward.', image: 'assets/power-zone-strength-floor.jpg', alt: 'Strength training floor inside POWER ZONE', number: '01' },
-    { title: 'Cardio Zone', description: 'Find your pace with room to warm up, work hard, and recover.', image: 'assets/power-zone-cardio.jpg', alt: 'Cardio machines inside POWER ZONE', number: '02' },
-    { title: 'Free Weights', description: 'The fundamentals, ready when you are. Take your next set at your own pace.', image: 'assets/power-zone-free-weights.jpg', alt: 'Dumbbells in the POWER ZONE free weights area', number: '03' },
-    { title: 'Functional Training', description: 'Move with control. Build useful strength through every range of motion.', image: 'assets/power-zone-strength-floor.jpg', alt: 'Functional training floor at POWER ZONE', number: '04' },
-    { title: 'Personal Training', description: 'One-on-one coaching can help you create a plan that fits your goals.', image: 'assets/power-zone-free-weights.jpg', alt: 'Dumbbell area inside POWER ZONE', number: '05' },
-    { title: 'Modern Equipment', description: 'A range of training tools to support how you like to move.', image: 'assets/power-zone-cardio.jpg', alt: 'Cardio equipment at POWER ZONE', number: '06' }
+    { title: 'Strength Floor', description: 'A full training floor with strength equipment and room to work.', image: 'assets/power-zone-strength-floor.jpg', alt: 'Strength training floor inside POWER ZONE', number: '01' },
+    { title: 'Cardio Zone', description: 'Cardio equipment with space to warm up and find your pace.', image: 'assets/power-zone-cardio.jpg', alt: 'Cardio machines inside POWER ZONE', number: '02' },
+    { title: 'Free Weights', description: 'A dedicated dumbbell area for focused strength sessions.', image: 'assets/power-zone-free-weights.jpg', alt: 'Dumbbells in the POWER ZONE free weights area', number: '03' },
+    { title: 'Welcome Desk', description: 'The reception area is ready to welcome you in.', image: 'assets/power-zone-reception.jpg', alt: 'Reception and welcome desk at POWER ZONE', number: '04' },
+    { title: 'Changing & Shower', description: 'Changing and shower facilities for before or after your session.', image: 'assets/power-zone-changing-room.jpg', alt: 'Changing and shower area at POWER ZONE', number: '05' }
   ],
   gallery: [
     { image: 'assets/power-zone-strength-floor.jpg', alt: 'Strength training floor inside POWER ZONE', label: 'STRENGTH FLOOR', shape: 'gallery-large' },

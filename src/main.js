@@ -11,7 +11,7 @@
   facilityGrid.innerHTML = config.facilities.map(item => `
     <article class="facility-card reveal">
       <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.alt)}" loading="lazy" />
-      <span class="facility-number">${escapeHTML(item.number)} / 06</span>
+      <span class="facility-number">${escapeHTML(item.number)} / ${String(config.facilities.length).padStart(2, '0')}</span>
       <div class="facility-info"><h3>${escapeHTML(item.title)}</h3><p>${escapeHTML(item.description)}</p></div>
       <span class="facility-arrow" aria-hidden="true">↗</span>
     </article>`).join('');
